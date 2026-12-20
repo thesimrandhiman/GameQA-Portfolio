@@ -1,15 +1,18 @@
 {
   "files": {
-    "main.css": "/GameQA-Portfolio/static/css/main.dad48746.css",
-    "main.js": "/GameQA-Portfolio/static/js/main.e43617ae.js",
+    "main.css": "/GameQA-Portfolio/static/css/main.07118c9e.css",
+    "main.js": "/GameQA-Portfolio/static/js/main.0628912b.js",
     "static/js/453.5f3b0b44.chunk.js": "/GameQA-Portfolio/static/js/453.5f3b0b44.chunk.js",
+    "static/media/archivo-latin-standard-normal.woff2": "/GameQA-Portfolio/static/media/archivo-latin-standard-normal.bb1dad4de4bf8ae0cf6f.woff2",
+    "static/media/archivo-latin-ext-standard-normal.woff2": "/GameQA-Portfolio/static/media/archivo-latin-ext-standard-normal.009725e3b373d5e8f0a1.woff2",
+    "static/media/archivo-vietnamese-standard-normal.woff2": "/GameQA-Portfolio/static/media/archivo-vietnamese-standard-normal.164cfad175548d8d65ee.woff2",
     "index.html": "/GameQA-Portfolio/index.html",
-    "main.dad48746.css.map": "/GameQA-Portfolio/static/css/main.dad48746.css.map",
-    "main.e43617ae.js.map": "/GameQA-Portfolio/static/js/main.e43617ae.js.map",
+    "main.07118c9e.css.map": "/GameQA-Portfolio/static/css/main.07118c9e.css.map",
+    "main.0628912b.js.map": "/GameQA-Portfolio/static/js/main.0628912b.js.map",
     "453.5f3b0b44.chunk.js.map": "/GameQA-Portfolio/static/js/453.5f3b0b44.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.dad48746.css",
-    "static/js/main.e43617ae.js"
+    "static/css/main.07118c9e.css",
+    "static/js/main.0628912b.js"
   ]
 }
