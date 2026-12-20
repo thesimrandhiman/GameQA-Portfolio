@@ -376,16 +376,16 @@ function QAPortfolio() {
                     <div>
                       <h4 className="font-semibold text-primary mb-1 flex items-center gap-2"><span role="img" aria-label="Experience">💼</span> Experience</h4>
                       <ul className="list-disc list-inside text-base mb-3">
-                        <li><strong>QA Agent Manager</strong>, Empirical.run (Nov 2025 - Sep 2026)
+                        <li><strong>QA Agent Manager</strong>, Empirical.run (2025 - 2026)
                           <p className="text-sm text-foreground/80 pl-6 mb-2">Built a Playwright and TypeScript framework from scratch, managed AI QA agents, and looked after client test suites, some with 800+ tests.</p>
                         </li>
-                        <li><strong>Quality Assurance Tester</strong>, Virtualize Technologies (Jul 2023 - Oct 2025)
+                        <li><strong>Quality Assurance Tester</strong>, Virtualize Technologies (2023 - 2025)
                           <p className="text-sm text-foreground/80 pl-6 mb-2">Automated tests with Playwright and Unity games with AltTester, designed test plans, and ran playtesting sessions.</p>
                         </li>
-                        <li><strong>Functional QA</strong>, Keywords Studios (Dec 2021 - Jul 2023)
+                        <li><strong>Functional QA</strong>, Keywords Studios (2021 - 2023)
                           <p className="text-sm text-foreground/80 pl-6 mb-2">Functional, regression and compatibility testing across PlayStation, Xbox, Linux, Mac and Windows.</p>
                         </li>
-                        <li><strong>Game Tester</strong>, GameEon Studios (Jul 2021 - Nov 2021)
+                        <li><strong>Game Tester</strong>, GameEon Studios (2021)
                           <p className="text-sm text-foreground/80 pl-6 mb-2">Online game performance feedback, root-cause investigation and bug reports.</p>
                         </li>
                       </ul>
