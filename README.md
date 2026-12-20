@@ -1,70 +1,61 @@
-# Getting Started with Create React App
+# Simran Dhiman, QA portfolio
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+[![Tests](https://github.com/thesimrandhiman/GameQA-Portfolio/actions/workflows/tests.yml/badge.svg)](https://github.com/thesimrandhiman/GameQA-Portfolio/actions/workflows/tests.yml)
 
-## Available Scripts
+I test games by hand and web apps with code. This is my portfolio, and you can test it yourself:
+**[thesimrandhiman.github.io/GameQA-Portfolio](https://thesimrandhiman.github.io/GameQA-Portfolio/)**
 
-In the project directory, you can run:
+![The portfolio's headline, with a small pixel character and four bugs standing on the words](docs/portfolio.png)
 
-### `npm start`
+## What to try
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- **Play the headline.** Four bugs are loose in it. Catch them yourself, or let an automated player do it and compare times.
+- **Hunt for bugs.** Five planted bugs appear on the page. Each one you find opens the report I'd write for it.
+- **Run the page's checks.** Eight checks run in your browser, next to the Playwright version of each one.
+- **Review an AI's tests.** Decide which of three AI-written tests are worth keeping.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## The tests
 
-### `npm test`
+The Playwright suite is in [`e2e/portfolio.spec.ts`](e2e/portfolio.spec.ts). It has 13 tests, and each runs at desktop and phone size in Chromium. They cover:
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- **Content:** pictures load, job dates make sense, and platform totals match the table.
+- **Accessibility basics:** images have descriptions and form fields have labels.
+- **Layout:** nothing spills off the screen, and menu links lead to real sections.
+- **Behaviour:** the headline can be won, a planted bug can be found and fixed, the page's own checks notice the planted bugs, and an empty message is never sent.
 
-### `npm run build`
+[GitHub Actions](.github/workflows/tests.yml) runs the suite on every push to `main` and every pull request, split across two machines.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+The test code shown on the page is copied from the spec file at build time by [`scripts/specs.js`](scripts/specs.js), so the two always match.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Run it yourself
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+You need Node 20 or newer, and Google Chrome for the Playwright tests.
 
-### `npm run eject`
+```sh
+npm ci
+npm start          # opens the site at localhost:3000/GameQA-Portfolio
+npm run test:e2e   # runs the Playwright suite, starting the site if needed
+npm test           # runs the unit tests
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+To run the suite against the live site, set `SITE_URL`:
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```sh
+SITE_URL=https://thesimrandhiman.github.io/GameQA-Portfolio/ npm run test:e2e
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## Where things are
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+| Path | What it holds |
+| --- | --- |
+| `e2e/` | Playwright tests |
+| `src/data.js` | Jobs, games, skills and the planted bugs |
+| `src/Level.js` | The headline game and its automated player |
+| `src/checks.js` | The checks that run in the visitor's browser |
+| `src/Review.js` | The AI test review |
 
-## Learn More
+Built with React and plain CSS.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## Contact
 
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+[LinkedIn](https://linkedin.com/in/simrandhimanqa), or the form on the [site](https://thesimrandhiman.github.io/GameQA-Portfolio/#contact).
