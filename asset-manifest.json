@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/GameQA-Portfolio/static/css/main.44ee7d4a.css",
-    "main.js": "/GameQA-Portfolio/static/js/main.7491c553.js",
+    "main.js": "/GameQA-Portfolio/static/js/main.8fabaec7.js",
     "static/js/453.5f3b0b44.chunk.js": "/GameQA-Portfolio/static/js/453.5f3b0b44.chunk.js",
     "index.html": "/GameQA-Portfolio/index.html",
     "main.44ee7d4a.css.map": "/GameQA-Portfolio/static/css/main.44ee7d4a.css.map",
-    "main.7491c553.js.map": "/GameQA-Portfolio/static/js/main.7491c553.js.map",
+    "main.8fabaec7.js.map": "/GameQA-Portfolio/static/js/main.8fabaec7.js.map",
     "453.5f3b0b44.chunk.js.map": "/GameQA-Portfolio/static/js/453.5f3b0b44.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.44ee7d4a.css",
-    "static/js/main.7491c553.js"
+    "static/js/main.8fabaec7.js"
   ]
 }
