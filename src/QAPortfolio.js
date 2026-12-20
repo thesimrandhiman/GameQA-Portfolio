@@ -1,6 +1,6 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { ArrowRight, Mail, Twitter, Linkedin, Github, Code, FileText, CheckCircle, Phone } from "lucide-react";
+import { ArrowRight, Mail, Linkedin, Github, Code, FileText, CheckCircle } from "lucide-react";
 import { Button } from "./components/ui/button";
 import { Input } from "./components/ui/input";
 import { Textarea } from "./components/ui/textarea";
@@ -214,7 +214,7 @@ function QAPortfolio() {
       title: "Lysfanga: The Time Shift Warrior – QA Project (Quantic Dream)",
       description: "Tested Lysfanga: The Time Shift Warrior on Steam (PC). Managed and executed test cases, performed smoke, functional, regression, and ad-hoc testing, and reported bugs using Jira. Ensured a polished and stable release for Quantic Dream.",
       image: "https://cdn.cloudflare.steamstatic.com/steam/apps/2161620/header.jpg",
-      tags: ["Steam", "PC", "Quantic Dream", "Jira", "Smoke", "Functional", "Regression", "Destructive", "Ad-hoc", "Hack'nSlash"],
+      tags: ["PC", "Steam", "Functional", "Regression", "Ad-hoc", "Jira"],
       link: "https://store.steampowered.com/app/2161620/Lysfanga_The_Time_Shift_Warrior/",
     },
     {
@@ -222,7 +222,7 @@ function QAPortfolio() {
       title: "Suicide Squad: Kill the Justice League – QA Project (Warner Bros. Games)",
       description: "Tested Suicide Squad: Kill the Justice League on Steam (PC), PS5, and Xbox Series X/S. Conducted comprehensive playthroughs, managed test cases, and reported bugs using Jira, Testrail, and Confluence. Helped deliver a high-quality online looter shooter experience for Warner Bros. Games.",
       image: "https://cdn.cloudflare.steamstatic.com/steam/apps/315210/header.jpg",
-      tags: ["PC", "PS5", "Xbox Series X/S", "Jira", "Testrail", "Confluence", "Slack", "PS4 Neighborhood", "PS5 Neighborhood", "XDK", "Smoke", "Functional", "Regression", "Destructive", "Ad-hoc", "Online Looter Shooter", "Live Service"],
+      tags: ["PC", "PS5", "Xbox Series X/S", "Live Service", "Regression", "TestRail"],
       link: "https://www.suicidesquadgame.com/",
     },
     {
@@ -230,7 +230,7 @@ function QAPortfolio() {
       title: "Digimon Survive – QA & Certification (Bandai Namco)",
       description: "Tested Digimon Survive on PC, PS4, PS5, Nintendo Switch, and Xbox One. Ran full playthroughs, regressions, planned and executed test cases, and filed/managed bugs in the database. Ensured a high-quality release across all platforms.",
       image: "https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/c_scale,w_400/ncom/en_US/games/switch/d/digimon-survive-switch/hero",
-      tags: ["PC", "PS4", "PS5", "Switch", "Xbox One", "Regression", "Test Planning", "Bug Reporting"],
+      tags: ["PC", "PS4 / PS5", "Switch", "Xbox One", "Regression", "Test Planning"],
       link: "https://en.bandainamcoent.eu/digimon/digimon-survive",
     },
     {
@@ -238,7 +238,7 @@ function QAPortfolio() {
       title: "Dragon Ball FighterZ – QA Project (Bandai Namco)",
       description: "Tested Dragon Ball FighterZ on Steam (PC), PS4, and Xbox One. Executed test cases, performed smoke, functional, and regression testing, and reported bugs using Jira and platform tools. Supported a smooth and stable release for Bandai Namco.",
       image: "https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/c_scale,w_400/ncom/en_US/games/switch/d/dragon-ball-fighterz-switch/hero",
-      tags: ["PC", "PS4", "Xbox One", "Jira", "PS4 Neighborhood", "XDK", "Smoke", "Functional", "Regression", "Ad-hoc"],
+      tags: ["PC", "PS4", "Xbox One", "Smoke", "Regression", "Jira"],
       link: "https://en.bandainamcoent.eu/dragon-ball/dragon-ball-fighterz",
     },
     {
@@ -246,31 +246,25 @@ function QAPortfolio() {
       title: "Evil Genius 2 – QA Project (Rebellion Developments)",
       description: "Tested Evil Genius 2 on Steam (PC), PS4, PS5, Xbox One, and Xbox Series X/S. Managed and executed test cases, performed smoke, functional, regression, and ad-hoc testing, and reported bugs using Jira and platform tools. Helped ensure a quality release for Rebellion Developments.",
       image: "https://cdn.cloudflare.steamstatic.com/steam/apps/700600/header.jpg",
-      tags: ["PC", "PS4", "PS5", "Xbox One", "Xbox Series X/S", "Jira", "PS4 Neighborhood", "PS5 Neighborhood", "XDK", "Smoke", "Functional", "Regression", "Destructive", "Ad-hoc"],
-      link: "https://rebellion.com/games/evil-genius-2-world-domination/",
+      tags: ["PC", "PS4 / PS5", "Xbox One / Series X/S", "Functional", "Regression", "Jira"],
+      link: "https://rebellion.com/games/evil-genius-2/",
     },
     {
       id: 4,
       title: "Sniper Elite 5 – QA Project (Rebellion Developments)",
       description: "Tested Sniper Elite 5 on Steam (PC), PS4, PS5, Xbox One, and Xbox Series X/S. Conducted playthroughs, managed test cases, and performed smoke, functional, regression, and ad-hoc testing. Reported bugs using Jira and platform tools to support a successful launch for Rebellion Developments.",
       image: "https://cdn.cloudflare.steamstatic.com/steam/apps/1029690/header.jpg",
-      tags: ["PC", "PS4", "PS5", "Xbox One", "Xbox Series X/S", "Jira", "PS4 Neighborhood", "PS5 Neighborhood", "XDK", "Smoke", "Functional", "Regression", "Destructive", "Ad-hoc"],
+      tags: ["PC", "PS4 / PS5", "Xbox One / Series X/S", "Functional", "Ad-hoc", "Jira"],
       link: "https://rebellion.com/games/sniper-elite-5/",
     },
   ];
 
   // Game QA-focused technical skills
   const skills = [
-    { name: "Manual & Exploratory Gameplay Testing", level: 97, icon: <CheckCircle className="h-5 w-5" /> },
-    { name: "Bug Reporting & Tracking (JIRA, TestRail, Bugzilla)", level: 95, icon: <FileText className="h-5 w-5" /> },
-    { name: "Regression & Reproduction Steps", level: 93, icon: <ArrowRight className="h-5 w-5" /> },
-    { name: "Platform/Device Coverage (PS/Xbox/Switch/PC/VR/Mobile)", level: 92, icon: <Code className="h-5 w-5" /> },
-    { name: "Performance & Compatibility Testing", level: 90, icon: <Phone className="h-5 w-5" /> },
-    { name: "Test Plan & Scenario Design", level: 88, icon: <CheckCircle className="h-5 w-5" /> },
-    { name: "Multiplayer/Network QA", level: 85, icon: <ArrowRight className="h-5 w-5" /> },
-    { name: "Agile/Scrum Collaboration", level: 87, icon: <FileText className="h-5 w-5" /> },
-    { name: "Accessibility & Usability QA", level: 82, icon: <CheckCircle className="h-5 w-5" /> },
-    { name: "Game QA Tools (Steam, Xbox Manager, PlayStation Tools)", level: 80, icon: <Code className="h-5 w-5" /> },
+    { name: "Gameplay Testing", icon: <CheckCircle className="h-5 w-5" />, items: ["Manual", "Exploratory", "Regression", "Multiplayer / Network", "Playtesting"] },
+    { name: "Platforms", icon: <Code className="h-5 w-5" />, items: ["PlayStation", "Xbox", "Nintendo Switch", "PC", "VR", "iOS", "Android"] },
+    { name: "Planning & Reporting", icon: <FileText className="h-5 w-5" />, items: ["Test Plans", "Scenario Design", "Bug Reports", "Reproduction Steps", "JIRA", "TestRail", "Bugzilla", "Agile / Scrum"] },
+    { name: "Player Experience", icon: <ArrowRight className="h-5 w-5" />, items: ["Performance", "Compatibility", "Accessibility", "Usability"] },
   ];
 
   // AI QA and automation work
@@ -286,6 +280,15 @@ function QAPortfolio() {
     <div className="min-h-screen bg-background text-foreground relative flex flex-col items-center">
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:14px_24px]" />
       <div className="absolute inset-0 bg-gradient-radial from-primary/5 via-transparent to-transparent" />
+      <nav aria-label="Main" className="sticky top-0 z-50 w-full bg-white/95 backdrop-blur border-b shadow-sm">
+        <ul className="max-w-4xl mx-auto flex flex-wrap justify-center gap-x-3.5 md:gap-x-8 px-2 py-1 text-sm md:text-base font-medium">
+          {[["about", "About"], ["automation", "Automation"], ["skills", "Skills"], ["projects", "Projects"], ["contact", "Contact"]].map(([id, label]) => (
+            <li key={id}>
+              <a href={"#" + id} className="inline-block py-2 text-foreground hover:text-primary transition-colors">{label}</a>
+            </li>
+          ))}
+        </ul>
+      </nav>
       <div className="w-full max-w-4xl bg-white rounded-xl shadow-lg flex flex-col items-center relative pt-20 pb-10 px-8 mt-16 mb-8">
         <main className="w-full flex flex-col items-center">
           <section id="about" className="py-20 w-full flex justify-center">
@@ -490,7 +493,7 @@ function QAPortfolio() {
                 </div>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                  {skills.map((skill, index) => (
+                  {skills.map((skill) => (
                     <motion.div
                       key={skill.name}
                       variants={itemFadeIn}
@@ -504,17 +507,11 @@ function QAPortfolio() {
                         </div>
                         <h3 className="font-semibold text-primary/90">{skill.name}</h3>
                       </div>
-                      <div className="h-2 bg-muted rounded-full overflow-hidden">
-                        <motion.div
-                          className="h-full bg-gradient-to-r from-primary to-secondary shadow-sm"
-                          initial={{ width: 0 }}
-                          whileInView={{ width: `${skill.level}%` }}
-                          transition={{ duration: 1, delay: index * 0.1 }}
-                        />
+                      <div className="flex flex-wrap gap-2">
+                        {skill.items.map((item) => (
+                          <Badge key={item} variant="secondary">{item}</Badge>
+                        ))}
                       </div>
-                      <p className="text-right text-sm text-foreground mt-1">
-                        {skill.level}%
-                      </p>
                     </motion.div>
                   ))}
                 </div>
@@ -571,18 +568,16 @@ function QAPortfolio() {
                               </Badge>
                             ))}
                           </div>
-                          <Button
-                            asChild
-                            variant="outline"
-                            className="w-full group bg-gradient-to-r from-primary/10 to-secondary/10 hover:from-primary/20 hover:to-secondary/20 transition-all duration-200 shadow-md"
+                          <a
+                            href={project.link}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label={"View project: " + project.title}
+                            className="group w-full px-4 py-2 rounded font-semibold text-primary border border-primary/20 hover:border-primary/40 flex items-center justify-center gap-2 bg-gradient-to-r from-primary/10 to-secondary/10 hover:from-primary/20 hover:to-secondary/20 transition-all duration-200 shadow-md"
                           >
-                            <a href={project.link} target="_blank" rel="noopener noreferrer">
-                              <span className="flex items-center gap-2">
-                                View Project
-                                <ArrowRight className="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1" />
-                              </span>
-                            </a>
-                          </Button>
+                            View Project
+                            <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+                          </a>
                         </div>
                       </Card>
                     </motion.div>
@@ -612,13 +607,15 @@ function QAPortfolio() {
 
                 <div className="mt-12 flex justify-center space-x-6">
                   {[
-                    { icon: <Github className="h-7 w-7" />, label: "GitHub", color: '#333' },
-                    { icon: <Linkedin className="h-7 w-7" />, label: "LinkedIn", color: '#0A66C2' },
-                    { icon: <Twitter className="h-7 w-7" />, label: "Twitter", color: '#1DA1F2' },
-                  ].map(({ icon, label, color }) => (
+                    { icon: <Github className="h-7 w-7" />, label: "GitHub", color: '#333', href: "https://github.com/thesimrandhiman" },
+                    { icon: <Linkedin className="h-7 w-7" />, label: "LinkedIn", color: '#0A66C2', href: "https://in.linkedin.com/in/simrandhimanqa" },
+                  ].map(({ icon, label, color, href }) => (
                     <motion.a
                       key={label}
-                      href="#"
+                      href={href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={label}
                       whileHover={{ scale: 1.18, color }}
                       whileTap={{ scale: 0.95 }}
                       className="text-foreground hover:text-primary transition-colors"
