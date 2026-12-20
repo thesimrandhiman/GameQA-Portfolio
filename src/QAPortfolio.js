@@ -267,12 +267,20 @@ function QAPortfolio() {
     { name: "Platform/Device Coverage (PS/Xbox/Switch/PC/VR/Mobile)", level: 92, icon: <Code className="h-5 w-5" /> },
     { name: "Performance & Compatibility Testing", level: 90, icon: <Phone className="h-5 w-5" /> },
     { name: "Test Plan & Scenario Design", level: 88, icon: <CheckCircle className="h-5 w-5" /> },
-    { name: "Gen AI Automation & Scripting (Cypress, Appium, Selenium)", level: 80, icon: <Github className="h-5 w-5" /> },
     { name: "Multiplayer/Network QA", level: 85, icon: <ArrowRight className="h-5 w-5" /> },
     { name: "Agile/Scrum Collaboration", level: 87, icon: <FileText className="h-5 w-5" /> },
     { name: "Accessibility & Usability QA", level: 82, icon: <CheckCircle className="h-5 w-5" /> },
     { name: "Game QA Tools (Steam, Xbox Manager, PlayStation Tools)", level: 80, icon: <Code className="h-5 w-5" /> },
   ];
+
+  // AI QA and automation work
+  const automation = [
+    { title: "AI QA Agents", icon: <CheckCircle className="h-5 w-5" />, text: "Managed AI agents that generate Playwright test suites. Reviewed their output for user-facing assertions, deterministic checks, and stability." },
+    { title: "Automation Frameworks", icon: <Code className="h-5 w-5" />, text: "Built a Playwright and TypeScript framework from scratch, and maintained reusable frameworks for functional, regression, and integration testing." },
+    { title: "Faster Test Runs", icon: <ArrowRight className="h-5 w-5" />, text: "Brought test run time under 17 minutes using sharding and parallel execution." },
+    { title: "Unity Game Automation", icon: <FileText className="h-5 w-5" />, text: "Automated Unity game testing with AltTester, bringing automation into game QA." },
+  ];
+  const automationTools = ["Playwright", "TypeScript", "AltTester", "Selenium", "Appium", "Postman", "JMeter", "GitHub Actions", "BrowserStack", "Claude Code"];
 
   return (
     <div className="min-h-screen bg-background text-foreground relative flex flex-col items-center">
@@ -294,7 +302,7 @@ function QAPortfolio() {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.2 }}
                 >
-                  Unleashing Flawless Gameplay: Expert QA for Every Game
+                  AI QA, Test Automation and Game Testing
                 </motion.h1>
                 <motion.p
                   className="text-xl text-foreground"
@@ -302,7 +310,7 @@ function QAPortfolio() {
                   animate={{ opacity: 1 }}
                   transition={{ delay: 0.4 }}
                 >
-                  Crafting Quality Through Innovative Testing Solutions
+                  Playwright test automation. Hands-on QA for AAA and indie games.
                 </motion.p>
               </div>
               <Card className="p-6 bg-white/60 backdrop-blur-md shadow-2xl border border-white/30 relative overflow-hidden">
@@ -329,7 +337,7 @@ function QAPortfolio() {
                     />
                   </motion.div>
                   <span className="text-xl font-bold text-primary">Simran Dhiman</span>
-                  <span className="text-base text-foreground/80">Game QA Specialist</span>
+                  <span className="text-base text-center text-foreground/80">AI QA &amp; Automation Engineer | Game QA Specialist</span>
                   <span className="text-sm text-muted-foreground">Chandigarh, India</span>
                   <div className="flex gap-3 mt-3">
                     <motion.a
@@ -348,12 +356,14 @@ function QAPortfolio() {
                 {/* Description and details below profile */}
                 <div>
                   <p className="text-lg leading-relaxed mb-4 text-center">
-                    <span className="inline-flex items-center gap-2 font-semibold text-primary"><span role="img" aria-label="Trophy">🏆</span> AAA Game Quality Assurance</span><br/>
-                    I am a passionate Game QA professional with hands-on experience testing blockbuster titles and indie gems across PlayStation, Xbox, VR, Mobile, and PC. My mission is to ensure every player enjoys a flawless, immersive experience.
+                    <span className="inline-flex items-center gap-2 font-semibold text-primary"><span role="img" aria-label="Trophy">🏆</span> From AAA Games to AI-Driven Test Automation</span><br/>
+                    I started in game QA, testing blockbuster titles and indie gems across PlayStation, Xbox, VR, Mobile, and PC. Most recently I built Playwright and TypeScript test automation and managed AI agents that write tests, reviewing their output for quality and stability. I bring a game tester's eye for bugs to both.
                   </p>
                   <div className="mb-4">
                     <span className="inline-flex items-center gap-2 font-semibold text-secondary"><span role="img" aria-label="Toolbox">🛠️</span> What I Do</span>
                     <ul className="list-disc list-inside text-base mt-1">
+                      <li>Test automation with Playwright and TypeScript, from framework design to faster parallel runs</li>
+                      <li>Managing AI QA agents and reviewing the tests they generate</li>
                       <li>Manual & automated gameplay testing (RPG, FPS, VR, Battle Royale, Sim, Puzzle, and more)</li>
                       <li>Platform coverage: PlayStation, Xbox, Nintendo Switch, PC, iOS, Android, VR (Oculus, HTC Vive)</li>
                       <li>Bug hunting, reporting, and regression using JIRA, TestRail, Confluence, Bugzilla</li>
@@ -366,10 +376,18 @@ function QAPortfolio() {
                     <div>
                       <h4 className="font-semibold text-primary mb-1 flex items-center gap-2"><span role="img" aria-label="Experience">💼</span> Experience</h4>
                       <ul className="list-disc list-inside text-base mb-3">
-                        <li><strong>QA Agent Manager</strong>, Empirical.run (Nov 2025 - Sep 2026)</li>
-                        <li><strong>Senior QA</strong>, Virtualize Technologies (Jul 2023 - Oct 2025)</li>
-                        <li><strong>Functional QA</strong>, Keywords Studios (Dec 2021 - Jul 2023)</li>
-                        <li><strong>Game Tester</strong>, GameEon Studios (Jul 2021 - Nov 2021)</li>
+                        <li><strong>QA Agent Manager</strong>, Empirical.run (Nov 2025 - Sep 2026)
+                          <p className="text-sm text-foreground/80 pl-6 mb-2">Built a Playwright and TypeScript framework from scratch, managed AI QA agents, and looked after client test suites, some with 800+ tests.</p>
+                        </li>
+                        <li><strong>Quality Assurance Tester</strong>, Virtualize Technologies (Jul 2023 - Oct 2025)
+                          <p className="text-sm text-foreground/80 pl-6 mb-2">Automated tests with Playwright and Unity games with AltTester, designed test plans, and ran playtesting sessions.</p>
+                        </li>
+                        <li><strong>Functional QA</strong>, Keywords Studios (Dec 2021 - Jul 2023)
+                          <p className="text-sm text-foreground/80 pl-6 mb-2">Functional, regression and compatibility testing across PlayStation, Xbox, Linux, Mac and Windows.</p>
+                        </li>
+                        <li><strong>Game Tester</strong>, GameEon Studios (Jul 2021 - Nov 2021)
+                          <p className="text-sm text-foreground/80 pl-6 mb-2">Online game performance feedback, root-cause investigation and bug reports.</p>
+                        </li>
                       </ul>
                       <h4 className="font-semibold text-primary mb-1 flex items-center gap-2"><span role="img" aria-label="Education">🎓</span> Education</h4>
                       <ul className="list-disc list-inside text-base mb-3">
@@ -410,6 +428,48 @@ function QAPortfolio() {
             </motion.div>
           </section>
 
+            <section id="automation" className="py-20 w-full flex justify-center">
+              <motion.div
+                initial="hidden"
+                whileInView="visible"
+                viewport={{ once: true }}
+                variants={staggerContainer}
+                className="container max-w-4xl mx-auto"
+              >
+                <div className="text-center mb-12">
+                  <h2 className="text-3xl font-bold mb-4 flex items-center justify-center gap-2">
+                    <span role="img" aria-label="Robot">🤖</span> AI QA &amp; Test Automation
+                  </h2>
+                  <p className="text-foreground text-lg">
+                    Recent work with AI test agents, automation frameworks, and game automation
+                  </p>
+                </div>
+
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  {automation.map((item) => (
+                    <motion.div
+                      key={item.title}
+                      variants={itemFadeIn}
+                      className="bg-white/70 backdrop-blur-lg p-6 rounded-xl shadow-xl border border-white/30 hover:border-primary/60 transition-all duration-300"
+                    >
+                      <div className="flex items-center gap-3 mb-3">
+                        <div className="p-2 rounded-full bg-gradient-to-br from-primary/30 to-secondary/20 shadow-md">
+                          {item.icon}
+                        </div>
+                        <h3 className="font-semibold text-primary/90">{item.title}</h3>
+                      </div>
+                      <p className="text-foreground">{item.text}</p>
+                    </motion.div>
+                  ))}
+                </div>
+                <div className="flex flex-wrap justify-center gap-2 mt-8">
+                  {automationTools.map((tool) => (
+                    <Badge key={tool} variant="secondary">{tool}</Badge>
+                  ))}
+                </div>
+              </motion.div>
+            </section>
+
             <section id="skills" className="py-20 bg-muted/50 w-full flex justify-center">
               <motion.div
                 initial="hidden"
@@ -425,7 +485,7 @@ function QAPortfolio() {
                     <span className="absolute left-1/2 -bottom-2 -translate-x-1/2 w-24 h-1 bg-gradient-to-r from-primary/60 to-secondary/60 rounded-full opacity-60" />
                   </h2>
                   <p className="text-foreground text-lg">
-                    Specialized in end-to-end game quality assurance: bug hunting, platform coverage, regression, automation, and player experience.
+                    Specialized in end-to-end game quality assurance: bug hunting, platform coverage, regression, and player experience.
                   </p>
                 </div>
 
