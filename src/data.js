@@ -83,7 +83,7 @@ export const jobs = [
     years: "2025 - 2026",
     role: "QA Agent Manager",
     company: "Empirical.run",
-    logo: { file: "empirical.svg", width: 44, height: 44 },
+    logo: { file: "empirical.png", width: 145, height: 38 },
     lead: "I managed AI agents that write Playwright tests, and reviewed their work for quality and stability.",
     points: [
       "Built a Playwright and TypeScript framework from scratch",
