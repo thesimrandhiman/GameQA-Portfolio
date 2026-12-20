@@ -1,5 +1,4 @@
 
-import './App.css';
 import QAPortfolio from './QAPortfolio';
 
 function App() {
