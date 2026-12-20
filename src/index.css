@@ -251,8 +251,19 @@ button {
   border-top: 1px solid var(--line);
 }
 
-.job > div > p {
+.job > div:last-child > p {
   margin-top: 0.25rem;
+}
+
+.when {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.625rem;
+}
+
+.when img {
+  display: block;
 }
 
 .years {
@@ -268,7 +279,7 @@ button {
   font-size: 1.5rem;
 }
 
-.job-main > div > p {
+.job-main > div:last-child > p {
   margin-top: 0.5rem;
   font-size: 1.1875rem;
 }
@@ -822,6 +833,13 @@ tfoot .check {
   .skills > div,
   form {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .when {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
   }
 
   .hero img {

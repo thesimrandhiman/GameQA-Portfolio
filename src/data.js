@@ -83,6 +83,7 @@ export const jobs = [
     years: "2025 - 2026",
     role: "QA Agent Manager",
     company: "Empirical.run",
+    logo: { file: "empirical.svg", width: 44, height: 44 },
     lead: "I managed AI agents that write Playwright tests, and reviewed their work for quality and stability.",
     points: [
       "Built a Playwright and TypeScript framework from scratch",
@@ -96,6 +97,7 @@ export const jobs = [
     years: "2023 - 2025",
     role: "Quality Assurance Tester",
     company: "Virtualize Technologies",
+    logo: { file: "virtualize.png", width: 129, height: 32 },
     lead: "Automated tests with Playwright, and Unity games with AltTester. Wrote test plans and ran playtests.",
   },
   {
@@ -103,6 +105,7 @@ export const jobs = [
     years: "2021 - 2023",
     role: "Functional QA",
     company: "Keywords Studios",
+    logo: { file: "keywords.svg", width: 108, height: 38 },
     lead: "Functional, regression and compatibility testing on PlayStation, Xbox, Linux, Mac and Windows.",
   },
   {
@@ -110,6 +113,7 @@ export const jobs = [
     years: "2021",
     role: "Game Tester",
     company: "GameEon Studios",
+    logo: { file: "gameeon.png", width: 118, height: 36 },
     lead: "Gave performance feedback on online games, traced problems to their cause and reported them.",
   },
 ];

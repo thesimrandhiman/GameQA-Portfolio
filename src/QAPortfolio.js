@@ -85,11 +85,19 @@ function Work() {
           const years = planted && isBroken("dates") ? job.years.split(" - ").reverse().join(" - ") : job.years;
           return (
             <li key={job.id} className={job.points ? "job job-main" : "job"}>
-              <p className="years">
-                <Check label={`${job.company} dates`} bug={planted ? "dates" : undefined}>
-                  <span data-years={job.company}>{years}</span>
-                </Check>
-              </p>
+              <div className="when">
+                <p className="years">
+                  <Check label={`${job.company} dates`} bug={planted ? "dates" : undefined}>
+                    <span data-years={job.company}>{years}</span>
+                  </Check>
+                </p>
+                <img
+                  src={`${process.env.PUBLIC_URL}/logos/${job.logo.file}`}
+                  alt={`${job.company} logo`}
+                  width={job.logo.width}
+                  height={job.logo.height}
+                />
+              </div>
               <div>
                 <h3>
                   {job.role}, {job.company}

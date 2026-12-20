@@ -16,14 +16,16 @@ const settled = (img) =>
 
 export const checks = [
   {
-    name: "Every game shows its cover art",
+    name: "Every picture loads",
     async run() {
+      const images = all("main img");
       const covers = all("[data-cover]");
-      await Promise.all(covers.map((c) => c.querySelector("img")).filter(Boolean).map(settled));
-      const bad = covers.filter((c) => !c.querySelector("img")?.naturalWidth);
-      return bad.length
-        ? fail(`No art for ${bad.map((c) => c.dataset.cover).join(", ")}`)
-        : pass(`${covers.length} covers loaded`);
+      await Promise.all(images.map(settled));
+      const bad = [
+        ...images.filter((i) => !i.naturalWidth).map((i) => i.alt || "a game picture"),
+        ...covers.filter((c) => !c.querySelector("img")).map((c) => `${c.dataset.cover} cover art`),
+      ];
+      return bad.length ? fail(`Missing: ${bad.join(", ")}`) : pass(`${images.length} pictures loaded`);
     },
   },
   {
