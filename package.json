@@ -24,7 +24,11 @@
     "test": "react-scripts test",
     "eject": "react-scripts eject",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d build"
+    "deploy": "gh-pages -d build",
+    "prestart": "node scripts/specs.js",
+    "prebuild": "node scripts/specs.js",
+    "pretest": "node scripts/specs.js",
+    "test:e2e": "playwright test"
   },
   "eslintConfig": {
     "extends": [
@@ -45,6 +49,7 @@
     ]
   },
   "devDependencies": {
+    "@playwright/test": "^1.66.1",
     "autoprefixer": "^10.4.16",
     "gh-pages": "^6.0.0",
     "postcss": "^8.4.31",

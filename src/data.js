@@ -14,9 +14,13 @@ const steam = (id) => `https://cdn.cloudflare.steamstatic.com/steam/apps/${id}/h
 const nintendo = (slug) =>
   `https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_2.0/c_scale,w_400/ncom/en_US/games/switch/d/${slug}/hero`;
 
+const wide = (id) => `https://cdn.cloudflare.steamstatic.com/steam/apps/${id}/library_hero.jpg`;
+
 export const games = [
   {
     id: "suicide-squad",
+    wide: wide(315210),
+    focus: "72%", // keeps the character in view when the art is cropped
     title: "Suicide Squad: Kill the Justice League",
     studio: "Warner Bros. Games",
     on: ["pc", "ps5", "xsx"],
@@ -27,6 +31,8 @@ export const games = [
   },
   {
     id: "sniper-elite-5",
+    wide: wide(1029690),
+    focus: "40%", // keeps the character in view when the art is cropped
     title: "Sniper Elite 5",
     studio: "Rebellion",
     on: ["pc", "ps4", "ps5", "xb1", "xsx"],
@@ -37,6 +43,8 @@ export const games = [
   },
   {
     id: "evil-genius-2",
+    wide: wide(700600),
+    focus: "48%", // keeps the character in view when the art is cropped
     title: "Evil Genius 2",
     studio: "Rebellion",
     on: ["pc", "ps4", "ps5", "xb1", "xsx"],
@@ -47,6 +55,8 @@ export const games = [
   },
   {
     id: "digimon-survive",
+    wide: wide(871980),
+    focus: "55%", // keeps the character in view when the art is cropped
     title: "Digimon Survive",
     studio: "Bandai Namco",
     on: ["pc", "ps4", "ps5", "xb1", "switch"],
@@ -57,6 +67,8 @@ export const games = [
   },
   {
     id: "dragon-ball-fighterz",
+    wide: wide(678950),
+    focus: "68%", // keeps the character in view when the art is cropped
     title: "Dragon Ball FighterZ",
     studio: "Bandai Namco",
     on: ["pc", "ps4", "xb1"],
@@ -67,6 +79,8 @@ export const games = [
   },
   {
     id: "lysfanga",
+    wide: wide(2161620),
+    focus: "82%", // keeps the character in view when the art is cropped
     title: "Lysfanga: The Time Shift Warrior",
     studio: "Quantic Dream",
     on: ["pc"],
@@ -119,10 +133,19 @@ export const jobs = [
 ];
 
 export const skills = [
-  ["Automation", "Playwright, TypeScript, AltTester for Unity, Selenium, Appium, Postman, JMeter, GitHub Actions, BrowserStack, Claude Code"],
-  ["Game testing", "Exploratory, regression, compatibility, performance, multiplayer and network, accessibility, playtesting"],
+  [
+    "Automation",
+    "Playwright, TypeScript, AltTester for Unity, Selenium, Appium, Postman, JMeter, GitHub Actions, BrowserStack, Claude Code",
+  ],
+  [
+    "Game testing",
+    "Exploratory, regression, compatibility, performance, multiplayer and network, accessibility, playtesting",
+  ],
   ["Devices", "PlayStation, Xbox, Nintendo Switch, PC, iOS, Android, and VR on Oculus and HTC Vive"],
-  ["Console tools", "Xbox GDK, Xbox Manager, PlayStation Publishing Tools, Neighborhood (PS4), Target Manager (PS5), NDI (Switch)"],
+  [
+    "Console tools",
+    "Xbox GDK, Xbox Manager, PlayStation Publishing Tools, Neighborhood (PS4), Target Manager (PS5), NDI (Switch)",
+  ],
   ["Planning and tracking", "Jira, TestRail, Confluence, Bugzilla, test plans, Agile and Scrum"],
 ];
 
@@ -189,10 +212,10 @@ export const bugs = [
     title: "Run the tests button moves away when used",
     kind: "Input",
     severity: "High",
-    steps: ["Start the bug hunt", "Go to the tests section", "Try to press Run the tests"],
+    steps: ["Start the bug hunt", "Go to the automation section", "Try to press Run the tests"],
     expected: "The button stays in place and runs the tests.",
     actual: "The button jumps away from the pointer.",
     hint: "One button doesn't want to be pressed. Keep trying.",
-    section: "tests",
+    section: "automation",
   },
 ];
