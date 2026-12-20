@@ -1,4 +1,4 @@
-# Simran Dhiman, QA portfolio
+# Simran Singh, QA portfolio
 
 [![Tests](https://github.com/thesimrandhiman/GameQA-Portfolio/actions/workflows/tests.yml/badge.svg)](https://github.com/thesimrandhiman/GameQA-Portfolio/actions/workflows/tests.yml)
 

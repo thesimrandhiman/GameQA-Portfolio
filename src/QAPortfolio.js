@@ -23,7 +23,7 @@ function Header() {
     <header className="header">
       <div className="wrap">
         <a className="name" href="#top">
-          Simran Dhiman
+          Simran Singh
         </a>
         <nav aria-label="Main">
           {nav.map(([id, label]) => (
@@ -48,10 +48,10 @@ function Hero() {
       <div className="wrap">
         <Level onCaughtAll={hunt} />
         <div className="hello">
-          <img src={process.env.PUBLIC_URL + "/profile.jpg"} alt="Simran Dhiman" width="640" height="640" />
+          <img src={process.env.PUBLIC_URL + "/profile.jpg"} alt="Simran Singh" width="640" height="640" />
           <div>
             <p className="intro">
-              I'm Simran, a QA engineer in Chandigarh, India. I've tested games on PlayStation, Xbox, Switch and PC,
+              I'm Simran, a QA engineer in Gurgaon, India. I've tested games on PlayStation, Xbox, Switch and PC,
               built a Playwright and TypeScript framework from scratch, and reviewed tests written by AI agents.
             </p>
             <p className="links">
